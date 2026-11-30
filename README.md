@@ -7,7 +7,6 @@
   <img src="img.jpeg" width="200px">
 </p>
 
-- 📅 Born in 2009
 - 🎓 System Developer Student
 - 👨‍💻 Software Engineer
 - 🚀 Front-End/Mobile Developer
